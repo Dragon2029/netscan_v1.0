@@ -107,7 +107,7 @@ tqdm>=4.60.0
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com//netscan_v1.0.git
+git clone https://github.com/Dragon2029/netscan_v1.0.git
 cd netscan
 
 # 2. (Recommended) create a virtual environment
