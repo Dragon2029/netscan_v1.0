@@ -108,7 +108,7 @@ tqdm>=4.60.0
 ```bash
 # 1. Clone the repository
 git clone https://github.com/Dragon2029/netscan_v1.0.git
-cd netscan
+cd netscan_v1.0
 
 # 2. (Recommended) create a virtual environment
 python3 -m venv venv
